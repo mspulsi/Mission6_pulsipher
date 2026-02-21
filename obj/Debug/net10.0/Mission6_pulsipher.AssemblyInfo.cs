@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mission6_pulsipher")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1ff8a10527c7d10b46159d9669e5123c14bf27e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mission6_pulsipher")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mission6_pulsipher")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

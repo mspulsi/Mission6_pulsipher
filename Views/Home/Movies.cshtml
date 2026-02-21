@@ -1,0 +1,47 @@
+@model MovieViewModel
+
+@{
+    ViewData["Title"] = "All Movies";
+}
+<table class="table table-responsive">
+    <thead class="table-dark">
+    <td>Category</td>
+    <td>Title</td>
+    <td>Year</td>
+    <td>Director</td>
+    <td>Rating</td>
+    <td>Edited</td>
+    <td>Lent to</td>
+    <td>Copied to Plex</td>
+    <td>Notes</td>
+    <td></td>
+    <td></td>
+    </thead>
+    <tbody>
+    @foreach (var movie in Model.MovieList)
+    {
+        <tr>
+            <td>@movie.CategoryId</td>
+            <td>@movie.Title</td>
+            <td>@movie.Year</td>
+            <td>@movie.Director</td>
+            <td>@movie.Rating</td>
+            <td>@movie.Edited</td>
+            <td>@movie.LentTo</td>
+            <td>@movie.CopiedToPlex</td>
+            <td>@movie.Notes</td>
+            <td>
+                <form asp-action="Form" asp-route-id="@movie.MovieId" method="get">
+                    <button type="submit" class="btn-info">Edit</button>
+                </form>
+            </td>
+            <td>
+                <form asp-action="Movies" asp-route-id="@movie.MovieId" method="post">
+                    <input type="hidden" asp-for="Movie.MovieId"/>
+                    <button type="submit" class="btn-danger">Delete</button>
+                </form>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

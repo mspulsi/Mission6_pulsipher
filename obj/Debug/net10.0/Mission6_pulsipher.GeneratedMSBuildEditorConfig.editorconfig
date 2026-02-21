@@ -42,6 +42,10 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Kb2VsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[/Users/mspul/RiderProjects/Mission6_pulsipher/Views/Home/Movies.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Nb3ZpZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [/Users/mspul/RiderProjects/Mission6_pulsipher/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 

@@ -1,27 +1,33 @@
 @{
     ViewData["Title"] = "Add a Film";
 }
-@model Movie
+@model MovieViewModel
 
 <div class="align-content-center">
     <form style="width: 500px" class="d-flex justify-content-center flex-column mx-auto" method="post">
-        <label asp-for="category">Category</label>
-        <input asp-for="category" required/>
+        <input asp-for="Movie.MovieId" type="hidden"/>
+        <label asp-for="Movie.CategoryId">Category</label>
+        <select asp-for="Movie.CategoryId" required>
+            @foreach (var category in Model.Categories)
+            {
+                <option value="@category.CategoryId">@category.CategoryName</option>
+            }
+        </select>
         <br/>
-        <label asp-for="title">Title</label>
-        <input asp-for="title" required/>
+        <label asp-for="Movie.Title">Title</label>
+        <input asp-for="Movie.Title" required/>
         <br/>
-        <label asp-for="year">Year</label>
-        <input asp-for="year" required/>
+        <label asp-for="Movie.Year">Year</label>
+        <input asp-for="Movie.Year" required/>
         <br/>
-        <label asp-for="director">Director</label>
-        <input asp-for="director" required/>
+        <label asp-for="Movie.Director">Director</label>
+        <input asp-for="Movie.Director" required/>
         <br/>
         <div class="d-flex flex-row">
             <div style="flex:1">
-                <label asp-for="rating">Rating</label>
+                <label asp-for="Movie.Rating">Rating</label>
                 <br/>
-                <select asp-for="rating" required>
+                <select asp-for="Movie.Rating" required>
                     <option value="G">G</option>
                     <option value="PG">PG</option>
                     <option value="PG-13">PG-13</option>
@@ -29,20 +35,27 @@
                 </select>
             </div>
             <div style="flex:1">
-                <label asp-for="edited">Edited?</label>
+                <label asp-for="Movie.Edited">Edited?</label>
                 <br/>
                 Yes
-                <input type="radio" value="Yes" asp-for="edited"/>
+                <input type="radio" value="True" asp-for="Movie.Edited"/>
                 No
-                <input type="radio" value="No" asp-for="edited"/>
+                <input type="radio" value="False" asp-for="Movie.Edited"/>
             </div>
         </div>
         <br/>
-        <label asp-for="lentTo">Lent To</label>
-        <input asp-for="lentTo"/>
+        <label asp-for="Movie.LentTo">Lent To</label>
+        <input asp-for="Movie.LentTo"/>
         <br/>
-        <label asp-for="notes">Notes</label>
-        <input asp-for="notes"/>
+        <label asp-for="Movie.Edited">Copied to Plex?</label>
+        <br/>
+        Yes
+        <input type="radio" value="True" asp-for="Movie.Edited"/>
+        No
+        <input type="radio" value="False" asp-for="Movie.Edited"/>
+        <br/>
+        <label asp-for="Movie.Notes">Notes</label>
+        <input asp-for="Movie.Notes"/>
         <br/>
         <br/>
         <button type="submit">Enter</button>

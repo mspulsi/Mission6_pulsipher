@@ -7,14 +7,17 @@ namespace Mission6_pulsipher.Models;
 public class Movie
 {
     [Key]
-    public int id { get; set; }
-    public string category { get; set; }
-    public string title  { get; set; }
-    public string year  { get; set; }
-    public string director  { get; set; }
-    public string rating  { get; set; }
-    public bool? edited  { get; set; }
-    public string? lentTo  { get; set; }
+    public int MovieId { get; set; }
+    public int CategoryId { get; set; }
+    public string Title  { get; set; }
+    public string Year  { get; set; }
+    public string? Director { get; set; }
+    public string Rating  { get; set; }
+    [Required]
+    public bool Edited  { get; set; }
+    public string? LentTo  { get; set; }
+    [Required]
+    public bool CopiedToPlex { get; set; }
     [MaxLength(25)]
-    public string? notes { get; set; }
+    public string? Notes { get; set; }
 }
